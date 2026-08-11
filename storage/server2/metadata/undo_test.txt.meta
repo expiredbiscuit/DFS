@@ -1,0 +1,13 @@
+filename=undo_test.txt
+owner=alice
+storage_server_id=1
+created_time=1764827695
+modified_time=1764827750
+accessed_time=1764827750
+file_size=33
+word_count=4
+char_count=33
+replica_count=2
+replica_servers=1,2
+read_users=alice,bob
+write_users=alice,bob

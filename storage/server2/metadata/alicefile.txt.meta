@@ -1,0 +1,13 @@
+filename=alicefile.txt
+owner=alice
+storage_server_id=1
+created_time=1763135339
+modified_time=1763135339
+accessed_time=1763135339
+file_size=0
+word_count=0
+char_count=0
+replica_count=2
+replica_servers=1,2
+read_users=alice,bob
+write_users=alice

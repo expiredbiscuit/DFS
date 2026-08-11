@@ -1,0 +1,13 @@
+filename=project.txt
+owner=alice
+storage_server_id=1
+created_time=1764826801
+modified_time=1764827509
+accessed_time=1764827509
+file_size=48
+word_count=9
+char_count=48
+replica_count=2
+replica_servers=1,2
+read_users=alice
+write_users=alice

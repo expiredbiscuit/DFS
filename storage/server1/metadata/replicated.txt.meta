@@ -1,0 +1,13 @@
+filename=replicated.txt
+owner=alice
+storage_server_id=1
+created_time=1764831806
+modified_time=1764831826
+accessed_time=1764831826
+file_size=15
+word_count=2
+char_count=15
+replica_count=2
+replica_servers=1,0
+read_users=alice
+write_users=alice

@@ -1,0 +1,13 @@
+filename=persist.txt
+owner=alice
+storage_server_id=1
+created_time=1764829120
+modified_time=1764829142
+accessed_time=1764829142
+file_size=16
+word_count=2
+char_count=16
+replica_count=2
+replica_servers=1,2
+read_users=alice
+write_users=alice

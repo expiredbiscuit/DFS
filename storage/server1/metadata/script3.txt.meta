@@ -1,0 +1,13 @@
+filename=script3.txt
+owner=alice
+storage_server_id=1
+created_time=1764828721
+modified_time=1764828779
+accessed_time=1764828779
+file_size=28
+word_count=5
+char_count=28
+replica_count=2
+replica_servers=1,2
+read_users=alice
+write_users=alice

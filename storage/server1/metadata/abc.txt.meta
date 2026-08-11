@@ -1,0 +1,13 @@
+filename=abc.txt
+owner=A
+storage_server_id=1
+created_time=1764851847
+modified_time=1764851847
+accessed_time=1764851847
+file_size=0
+word_count=0
+char_count=0
+replica_count=2
+replica_servers=1,0
+read_users=A
+write_users=A

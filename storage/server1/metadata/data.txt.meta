@@ -1,0 +1,13 @@
+filename=data.txt
+owner=alice
+storage_server_id=1
+created_time=1764826810
+modified_time=1764826810
+accessed_time=1764826810
+file_size=0
+word_count=0
+char_count=0
+replica_count=2
+replica_servers=1,2
+read_users=alice
+write_users=alice

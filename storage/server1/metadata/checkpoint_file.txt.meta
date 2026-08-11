@@ -1,0 +1,13 @@
+filename=checkpoint_file.txt
+owner=alice
+storage_server_id=1
+created_time=1764830586
+modified_time=1764830628
+accessed_time=1764830628
+file_size=49
+word_count=8
+char_count=49
+replica_count=2
+replica_servers=1,0
+read_users=alice
+write_users=alice

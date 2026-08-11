@@ -1,0 +1,13 @@
+filename=testfile.txt
+owner=alice
+storage_server_id=1
+created_time=1763134800
+modified_time=1763135021
+accessed_time=1763135021
+file_size=55
+word_count=8
+char_count=55
+replica_count=2
+replica_servers=1,2
+read_users=alice
+write_users=alice

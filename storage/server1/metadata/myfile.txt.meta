@@ -1,0 +1,13 @@
+filename=myfile.txt
+owner=alice
+storage_server_id=1
+created_time=1763135053
+modified_time=1763135126
+accessed_time=1763135126
+file_size=61
+word_count=11
+char_count=61
+replica_count=2
+replica_servers=1,2
+read_users=alice
+write_users=alice

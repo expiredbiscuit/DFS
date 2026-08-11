@@ -1,0 +1,13 @@
+filename=fresh.txt
+owner=alice
+storage_server_id=1
+created_time=1763138586
+modified_time=1763138614
+accessed_time=1763138614
+file_size=11
+word_count=3
+char_count=11
+replica_count=2
+replica_servers=1,2
+read_users=alice,bob
+write_users=alice

@@ -1,0 +1,13 @@
+filename=script2.txt
+owner=alice
+storage_server_id=1
+created_time=1764828643
+modified_time=1764828672
+accessed_time=1764828672
+file_size=19
+word_count=3
+char_count=19
+replica_count=2
+replica_servers=1,2
+read_users=alice
+write_users=alice

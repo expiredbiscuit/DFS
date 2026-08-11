@@ -1,0 +1,6 @@
+filename=checkpoint_file.txt
+tag=v1
+created_by=alice
+created_time=1764830608
+---CONTENT---
+Version 1 content here
